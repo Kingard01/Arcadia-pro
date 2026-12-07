@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "arcadia-pro",
+    "public": "dist",
+    "ignore": ["firebase.json", "**/.*"],
+    "headers": [
+      { "source": "**/*.html", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+    ]
+  },
+  "database": { "rules": "database.rules.json" }
+}

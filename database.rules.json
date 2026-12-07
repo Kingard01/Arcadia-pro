@@ -1,0 +1,26 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "arcadia": {
+      "rooms": {
+        "$code": {
+          ".read": true,
+          "log": {
+            "$msg": {
+              ".write": "!data.exists()",
+              ".validate": "newData.hasChildren(['t']) && newData.child('t').isString() && newData.child('t').val().length < 20"
+            }
+          }
+        }
+      },
+      "market": {
+        ".read": true,
+        "$code": {
+          ".write": true,
+          ".validate": "newData.hasChildren(['game','ts']) && newData.child('game').isString() && newData.child('game').val().length < 32"
+        }
+      }
+    }
+  }
+}

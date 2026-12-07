@@ -1,0 +1,15 @@
+{
+  "network": "arbitrumSepolia",
+  "contracts": {
+    "characters": "0xb9F2b1d1379493F47703405314E538304280d390",
+    "shop": "0x4a4ab57dfB4Be4a3BBc56E9fbe8155d42f6666a9",
+    "rewards": "0x74bC7e0035dAFd1A8a8bE7a0DDAAE3bf94cdb134",
+    "token": "0x82e64e8b466602C02F3f807dD386FDe71035dDDD",
+    "wager": "0xAf522FCC14695fC67373821D195e42a39A492926"
+  },
+  "arbToken": "0x2A98A7FE6CABde82C20662e6c758605B470bBcc4",
+  "airdropApi": "",
+  "firebaseDb": "https://hive-97c28-default-rtdb.firebaseio.com",
+  "carTypes": { "pulse": 9, "bolt": 10, "rollup": 11, "tank": 12, "nova": 13, "orbit": 14 },
+  "garageTreasury": "0x87E37196aBA48A944B3d8c4Af7fC3cebdcb5b604"
+}

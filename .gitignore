@@ -1,0 +1,35 @@
+# ── secrets: private keys live here, never commit ──
+.env
+.env.*
+!.env.example
+**/.env
+*.pem
+*.key
+keystore/
+# forge stores "sensitive values" from broadcasts here
+contracts/cache/
+
+# ── dependencies (reinstall: npm i / forge install) ──
+node_modules/
+contracts/lib/
+
+# ── build + tool output ──
+dist/
+contracts/out/
+contracts/broadcast/*/31337/
+.firebase/
+firebase-debug.log*
+database-debug.log*
+npm-debug.log*
+
+# ── local test artifacts ──
+dev/shots/
+__pycache__/
+*.pyc
+
+# ── OS / editor junk ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
